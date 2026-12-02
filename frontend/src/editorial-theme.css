@@ -273,3 +273,9 @@ footer { padding-top: 26px; border-top: 1px solid var(--editorial-line); color: 
   .case-demo { grid-template-columns: 1fr; }
   .dreamland-snapshots { padding: 14px; }
 }
+
+/* A wide, shallow portrait crops too tightly on portrait tablets. */
+@media (min-width: 600px) and (max-width: 800px) and (orientation: portrait) {
+  .identity-card { height: auto; min-height: 0; aspect-ratio: 1.35; }
+  .portrait-photo { object-position: center 27%; }
+}
