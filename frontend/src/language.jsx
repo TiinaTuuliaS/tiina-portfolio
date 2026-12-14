@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 const LANGUAGE_KEY = 'tiina-portfolio-language'
 
@@ -8,6 +8,7 @@ function initialLanguage() {
 
 export function useLanguage() {
   const [language, setLanguageState] = useState(initialLanguage)
+  useEffect(() => { document.documentElement.lang = language }, [language])
   const setLanguage = (next) => {
     setLanguageState(next)
     try { localStorage.setItem(LANGUAGE_KEY, next) } catch {}

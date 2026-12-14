@@ -279,3 +279,22 @@ footer { padding-top: 26px; border-top: 1px solid var(--editorial-line); color: 
   .identity-card { height: auto; min-height: 0; aspect-ratio: 1.35; }
   .portrait-photo { object-position: center 27%; }
 }
+
+@media print {
+  .cv-page { overflow: visible; }
+  .cv-page .cv-document { border: 0; padding: 0; }
+  .cv-page .cv-header { flex-direction: row; align-items: flex-start; }
+  .cv-page .cv-header-aside { width: auto; display: block; }
+  .cv-page .cv-grid, .cv-page .cv-sidebar, .cv-page .timeline { display: block; }
+  .cv-page .cv-sidebar { break-before: page; }
+  .cv-page .cv-intro > p:last-child { font-size: 13px; line-height: 1.4; }
+  .cv-page .cv-section h2 { font-size: 24px; margin-bottom: 16px; }
+  .cv-page .cv-section { padding: 10px 0; }
+  .cv-page .cv-tech-list { gap: 4px; }
+  .cv-page .cv-tech-list span { padding: 4px 6px; font-size: 10px; }
+  .cv-page .cv-footer { margin-top: 10px; padding-top: 10px; }
+  .cv-page .timeline-item { display: block; break-inside: avoid; margin-bottom: 16px; }
+  .cv-page .education-item, .cv-page .cv-header, .cv-page .cv-intro { break-inside: avoid; }
+  .cv-page .cv-tech-list span { break-inside: avoid; }
+  .cv-page .cv-portrait figcaption { display: none; }
+}

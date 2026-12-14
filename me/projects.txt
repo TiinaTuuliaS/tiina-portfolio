@@ -12,11 +12,11 @@ Core technologies include React, Vite, Node.js, Express, MongoDB, Mongoose, JWT,
 GitHub: https://github.com/TiinaTuuliaS/ai_research_assistant
 Live demo: https://airesearchassistant-production-967c.up.railway.app/
 
-This is a separate experimental application from the CV chatbot. Three AI agents produce source-backed competitor comparisons and market overviews. The work emphasises source traceability, structured data flow and evaluation of system reliability.
+This is a published experimental demo, separate from the CV chatbot. Tiina built and released it; do not describe it as an unpublished work in progress. Three AI agents produce source-backed competitor comparisons and market overviews. The work emphasises source traceability, structured data flow and evaluation of system reliability.
 
 The app uses React, React Router, Framer Motion, FastAPI, CrewAI, OpenAI GPT-4.1-mini and GPT-4.1, Serper, Pydantic, SQLite, SQLAlchemy, Docker, Railway, uv, npm and automated tests. Pydantic models validate the structure of findings, source references and analysis; they do not guarantee that claims are true.
 
-Two real example reports are publicly readable. Creating new research is limited to invited testers with an invite code, which keeps experimental API costs manageable. CrewAI is used in this project, not in the portfolio CV chatbot.
+Two real example reports are publicly readable without signing in. Creating new research is limited to invited testers with an invite code, which keeps experimental API costs manageable. CrewAI is used in this project, not in the portfolio CV chatbot.
 
 ## ha.ku
 GitHub: https://github.com/TiinaTuuliaS/ha.kumusic
